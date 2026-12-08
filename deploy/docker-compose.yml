@@ -14,6 +14,8 @@ services:
     environment:
       API_DOMAIN: ${API_DOMAIN}
       PORTAL_DOMAIN: ${PORTAL_DOMAIN}
+      PORTAL_ALIASES: ${PORTAL_ALIASES:-}
+      API_ALIASES: ${API_ALIASES:-}
       ACME_EMAIL: ${ACME_EMAIL}
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
@@ -50,6 +52,7 @@ services:
       args:
         API_URL: http://api:3000
         NEXT_PUBLIC_API_BASE_URL: https://${API_DOMAIN}
+        NEXT_PUBLIC_SITE_URL: https://${PORTAL_DOMAIN}
     restart: unless-stopped
     depends_on:
       - api

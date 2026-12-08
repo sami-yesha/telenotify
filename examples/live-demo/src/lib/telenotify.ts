@@ -7,7 +7,7 @@ export const COOKIE = 'tn_demo';
 
 export const config = {
   apiKey: process.env.TELENOTIFY_API_KEY ?? '',
-  apiUrl: process.env.TELENOTIFY_API_URL ?? 'https://telenotify-api.duckdns.org',
+  apiUrl: process.env.TELENOTIFY_API_URL ?? 'https://api.telenotify.et',
   signingSecret: process.env.TELENOTIFY_SIGNING_SECRET ?? '',
   publicUrl: (process.env.DEMO_PUBLIC_URL ?? '').replace(/\/$/, ''),
 };

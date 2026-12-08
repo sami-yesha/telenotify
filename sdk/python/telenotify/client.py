@@ -41,7 +41,7 @@ class Telenotify:
             )
         self.api_key: str = resolved_key
 
-        resolved_url = base_url or os.environ.get("TELENOTIFY_API_URL") or "https://telenotify-api.duckdns.org"
+        resolved_url = base_url or os.environ.get("TELENOTIFY_API_URL") or "https://api.telenotify.et"
         self.base_url: str = resolved_url.rstrip("/")
         self.timeout: float = timeout
         self.max_retries: int = max_retries
@@ -68,7 +68,7 @@ class Telenotify:
 
         headers = {
             "x-api-key": self.api_key,
-            "user-agent": "telenotify-python/0.1.0",
+            "user-agent": "telenotify-python/0.1.1",
         }
         encoded_body: Optional[bytes] = None
         if body is not None:

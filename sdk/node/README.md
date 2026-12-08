@@ -15,7 +15,7 @@ npm install @telenotify/node
 
 ## Quick start
 
-Get a sandbox key (`tn_test_…`) from the [developer portal](https://telenotify.duckdns.org). The API address is `https://telenotify-api.duckdns.org`.
+Get a sandbox key (`tn_test_…`) from the [developer portal](https://telenotify.et). The API address is `https://api.telenotify.et`.
 
 ```ts
 import { Telenotify } from '@telenotify/node';

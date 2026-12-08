@@ -5,12 +5,12 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setup(
     name="telenotify-python",
-    version="0.1.0",
+    version="0.1.1",
     author="sami-yesha",
     description="Official Python client for Telenotify: Telegram-first customer notifications and phone verification",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://telenotify.duckdns.org",
+    url="https://telenotify.et",
     packages=find_packages(),
     package_data={"telenotify": ["py.typed"]},
     classifiers=[

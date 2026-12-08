@@ -7,7 +7,7 @@ Every push to `main` deploys the hosted service by itself (`.github/workflows/de
 1. GitHub runs the API tests and type-checks the portal. If anything fails, nothing is deployed.
 2. GitHub's runner connects to the server over SSH with a dedicated deploy key.
 3. On the server, that key can only do one thing: `git pull`, then `deploy/auto-deploy.sh` (build, restart, clean old images).
-4. The workflow waits until `https://telenotify-api.duckdns.org/health` answers.
+4. The workflow waits until `https://api.telenotify.et/health` answers.
 
 Pushes that only change docs, Markdown files or the SDK are not deployed. To deploy by hand, open **Actions → Deploy → Run workflow** on GitHub.
 

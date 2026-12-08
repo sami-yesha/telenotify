@@ -19,7 +19,7 @@ function setup(org: object = {}, shortDescription = '') {
   const mail = { send: jest.fn() };
   const notifier = { notify: jest.fn() };
   const telegram = { clientForEnvironment: jest.fn().mockReturnValue(bot) };
-  const config = { get: () => 'https://telenotify.duckdns.org' };
+  const config = { get: () => 'https://telenotify.et' };
   const service = new BusinessService(prisma as any, config as any, { record: jest.fn() } as any, mail as any, notifier as any, telegram as any);
   return { service, prisma, mail, notifier, bot, org: current };
 }
@@ -58,7 +58,7 @@ describe('BusinessService', () => {
   it('puts the badge on the bot profile within Telegram’s 120 characters', async () => {
     const { service, bot, org } = setup({ businessStatus: 'VERIFIED', ...details });
     const { shortDescription } = await service.showOnBot(org, 'OWNER', actor);
-    expect(shortDescription).toBe('✓ Verified business on Telenotify: Abebe Pharmacy PLC. Check any bot at telenotify.duckdns.org/check');
+    expect(shortDescription).toBe('✓ Verified business on Telenotify: Abebe Pharmacy PLC. Check any bot at telenotify.et/check');
     expect(shortDescription.length).toBeLessThanOrEqual(120);
     expect(bot.setMyShortDescription).toHaveBeenCalledWith(shortDescription);
     await expect(setup().service.showOnBot(baseOrg, 'OWNER', actor)).rejects.toBeInstanceOf(BadRequestException);
