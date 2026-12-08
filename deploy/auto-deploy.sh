@@ -79,7 +79,7 @@ ask_demo_settings() {
   local settings
   settings=$(printf '%s' "$token" | docker compose -f docker-compose.vps.yml exec -T -e DEMO_PUBLIC_URL="https://$DEMO_DOMAIN" api node dist/ops/setup-live-demo.js) || return 1
   # Readable only by root.
-  (umask 077 && printf '%s\nTELENOTIFY_API_URL=https://telenotify-api.duckdns.org\nDEMO_PUBLIC_URL=https://%s\n' "$settings" "$DEMO_DOMAIN" > "$DEMO_DIR/.env") || return 1
+  (umask 077 && printf '%s\nTELENOTIFY_API_URL=https://api.telenotify.et\nDEMO_PUBLIC_URL=https://%s\n' "$settings" "$DEMO_DOMAIN" > "$DEMO_DIR/.env") || return 1
   echo "Live demo: settings saved in examples/live-demo/.env"
 }
 

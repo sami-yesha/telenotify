@@ -7,7 +7,7 @@ COPY . .
 # Baked in at build time: where /api/* is proxied, and the API address shown in docs.
 ARG API_URL=http://api:3000
 ARG NEXT_PUBLIC_API_BASE_URL
-ARG NEXT_PUBLIC_SITE_URL=https://telenotify.duckdns.org
+ARG NEXT_PUBLIC_SITE_URL=https://telenotify.et
 ENV API_URL=$API_URL NEXT_PUBLIC_API_BASE_URL=$NEXT_PUBLIC_API_BASE_URL NEXT_PUBLIC_SITE_URL=$NEXT_PUBLIC_SITE_URL NEXT_TELEMETRY_DISABLED=1
 RUN npm run build
 

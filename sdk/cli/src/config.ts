@@ -2,7 +2,7 @@ import { chmodSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync }
 import { homedir } from 'os';
 import { dirname, join } from 'path';
 
-export const DEFAULT_API_URL = 'https://telenotify-api.duckdns.org';
+export const DEFAULT_API_URL = 'https://api.telenotify.et';
 
 export interface Settings {
   apiKey?: string;

@@ -1,6 +1,6 @@
 # telenotify
 
-The official CLI for [Telenotify](https://telenotify.duckdns.org): receive webhook events on `localhost` without setting up public tunnels (no ngrok, no port forwarding), trigger sample events, and send test messages directly from your terminal.
+The official CLI for [Telenotify](https://telenotify.et): receive webhook events on `localhost` without setting up public tunnels (no ngrok, no port forwarding), trigger sample events, and send test messages directly from your terminal.
 
 - **Local webhook forwarding**: receive webhook events in development and forward them to your local server with valid `x-telenotify-signature` headers.
 - **Trigger sample events**: emit real events (`message.sent`, `message.undeliverable`, `customer.linked`, etc.) on demand.
@@ -94,7 +94,7 @@ All commands accept the following flags and environment variables:
 | Flag | Environment Variable | Description |
 |---|---|---|
 | `--key <tn_...>` | `TELENOTIFY_API_KEY` | Override the API key |
-| `--api-url <url>` | `TELENOTIFY_API_URL` | Override the API base URL (default: `https://telenotify-api.duckdns.org`) |
+| `--api-url <url>` | `TELENOTIFY_API_URL` | Override the API base URL (default: `https://api.telenotify.et`) |
 | `--print-json` | — | Print JSON payloads in `listen` mode |
 | `--markdown` | — | Enable Markdown formatting in `send` mode |
 | `-h`, `--help` | — | Show help |

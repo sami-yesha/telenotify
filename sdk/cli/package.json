@@ -1,10 +1,10 @@
 {
   "name": "telenotify",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Telenotify CLI: receive webhook events on localhost (no public URL, no tunnel), trigger sample events and send test messages.",
   "license": "MIT",
   "author": "sami-yesha",
-  "homepage": "https://telenotify.duckdns.org",
+  "homepage": "https://telenotify.et",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/sami-yesha/telenotify.git",

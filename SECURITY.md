@@ -11,7 +11,7 @@ Include what's affected, how to reproduce it and the impact you expect. We'll re
 ## Scope
 
 - The API (`src/`), the portal (`portal/`) and the SDK (`sdk/node/`).
-- The hosted service at telenotify.duckdns.org and telenotify-api.duckdns.org. Please test only against your own account and sandbox, and don't run load or denial-of-service tests.
+- The hosted service at telenotify.et and api.telenotify.et. Please test only against your own account and sandbox, and don't run load or denial-of-service tests.
 
 ## Supported versions
 

@@ -115,7 +115,7 @@ test('flags beat the environment, which beats the saved login', () => {
   assert.strictEqual(resolve({}, env).apiKey, 'tn_test_saved');
   assert.strictEqual(resolve({}, { ...env, TELENOTIFY_API_KEY: 'tn_test_env' }).apiKey, 'tn_test_env');
   assert.strictEqual(resolve({ key: 'tn_test_flag' }, { ...env, TELENOTIFY_API_KEY: 'tn_test_env' }).apiKey, 'tn_test_flag');
-  assert.strictEqual(resolve({}, env).apiUrl, 'https://telenotify-api.duckdns.org');
+  assert.strictEqual(resolve({}, env).apiUrl, 'https://api.telenotify.et');
 });
 
 test('trigger and send call the API and print the result', async () => {

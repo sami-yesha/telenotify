@@ -4,12 +4,18 @@
 
 # Caddy ignores X-Forwarded-For from clients and sets it to the real client IP,
 # which the API's rate limits rely on (TRUST_PROXY=1).
-{$PORTAL_DOMAIN} {
+#
+# PORTAL_ALIASES / API_ALIASES (optional, space-separated) are extra hostnames that
+# must already point at this server. Portal aliases redirect to PORTAL_DOMAIN; API
+# aliases are served as-is, so SDKs and webhooks using an old address keep working.
+{$PORTAL_DOMAIN} {$PORTAL_ALIASES} {
 	encode zstd gzip
+	@alias not host {$PORTAL_DOMAIN}
+	redir @alias https://{$PORTAL_DOMAIN}{uri} permanent
 	reverse_proxy portal:3001
 }
 
-{$API_DOMAIN} {
+{$API_DOMAIN} {$API_ALIASES} {
 	encode zstd gzip
 	reverse_proxy api:3000
 }

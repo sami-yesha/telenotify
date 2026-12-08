@@ -1,6 +1,6 @@
 # telenotify-python
 
-Official Python client for **[Telenotify](https://telenotify.duckdns.org)**: customer notifications and phone verification on Telegram, with an instant signal when you should fall back to SMS.
+Official Python client for **[Telenotify](https://telenotify.et)**: customer notifications and phone verification on Telegram, with an instant signal when you should fall back to SMS.
 
 - **Zero dependencies**: works out of the box using Python's standard library (Python 3.8+).
 - **Typed**: full type annotations and `py.typed` PEP 561 compliance.
@@ -15,7 +15,7 @@ pip install telenotify-python
 
 ## Quick start
 
-Get your API key (`tn_test_…` for sandbox or `tn_live_…` for production) from the [Telenotify Developer Portal](https://telenotify.duckdns.org).
+Get your API key (`tn_test_…` for sandbox or `tn_live_…` for production) from the [Telenotify Developer Portal](https://telenotify.et).
 
 ```python
 import os

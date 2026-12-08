@@ -1,5 +1,5 @@
 // Public address of the portal and landing page, for canonical links, the sitemap and share cards.
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://telenotify.duckdns.org').replace(/\/$/, '');
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://telenotify.et').replace(/\/$/, '');
 
 export const SITE_NAME = 'Telenotify';
 export const SITE_TITLE = 'Telenotify: customer notifications on Telegram, with one API call';

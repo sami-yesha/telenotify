@@ -10,8 +10,8 @@
 </p>
 
 <p align="center">
-  <a href="https://telenotify.duckdns.org">Website</a> ·
-  <a href="https://telenotify.duckdns.org/signup">Hosted (free)</a> ·
+  <a href="https://telenotify.et">Website</a> ·
+  <a href="https://telenotify.et/signup">Hosted (free)</a> ·
   <a href="https://www.npmjs.com/package/@telenotify/node">Node.js SDK</a> ·
   <a href="#self-host">Self-host</a> ·
   <a href="CONTRIBUTING.md">Contribute</a>

@@ -1,7 +1,7 @@
 import { Demo } from './demo';
 
 const REPO = 'https://github.com/sami-yesha/telenotify/tree/main/examples/live-demo';
-const PORTAL = 'https://telenotify.duckdns.org';
+const PORTAL = 'https://telenotify.et';
 
 export default function Page() {
   return (
@@ -44,7 +44,7 @@ export default function Page() {
             </a>{' '}
             ·{' '}
             <a href={PORTAL} className="font-medium text-brand-dark hover:underline">
-              telenotify.duckdns.org
+              telenotify.et
             </a>
           </p>
         </div>
