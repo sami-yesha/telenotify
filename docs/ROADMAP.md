@@ -39,7 +39,7 @@ Agreed order (2026-10-22). Tick items as they ship; keep this file current.
 - [x] Top progress bar when navigating between pages
 
 ## Operations
-- [x] Nightly encrypted database backups with a Telegram copy (docs/BACKUPS.md); needs a one-time setup on the server
+- [x] Encrypted database backups every 6 hours with a Telegram copy (docs/BACKUPS.md); needs a one-time setup on the server
 - [ ] Automatic deploys: removed for now, deploys are by hand and pushes to main only run the tests (docs/AUTO-DEPLOY.md explains how to bring them back)
 - [x] Operator analytics (/admin/analytics): growth funnel, delivery, verifications, webhooks, SMS fallback, and API usage by SDK/CLI/tool and version, endpoints, errors, busiest organizations
 
