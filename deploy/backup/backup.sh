@@ -49,8 +49,20 @@ log "Wrote $OUT ($SIZE)"
 find "$BACKUP_DIR" -name 'telenotify-*.tar.gz.enc' -type f -mtime +"$KEEP_DAYS" -print -delete | sed 's/^/Removed old backup: /'
 
 if [ -n "${BACKUP_TELEGRAM_BOT_TOKEN:-}" ]; then
-  RESPONSE="$(telegram sendDocument -F "document=@$OUT" -F "caption=Telenotify backup $STAMP ($SIZE). Encrypted; restore with deploy/backup/restore.sh")"
-  echo "$RESPONSE" | grep -q '"ok":true' || { log "Telegram upload failed: $RESPONSE"; false; }
-  log "Sent to Telegram"
+  # Bots can upload at most 50 MB per file: send bigger backups in 45 MB parts
+  # (join them with `cat file.part* > file` before restoring).
+  mkdir "$WORK/send"
+  if [ "$(stat -c %s "$OUT")" -gt $((45 * 1024 * 1024)) ]; then
+    split -b 45m -d "$OUT" "$WORK/send/$(basename "$OUT").part"
+  else
+    ln -s "$OUT" "$WORK/send/$(basename "$OUT")"
+  fi
+  PARTS=("$WORK/send"/*)
+  for i in "${!PARTS[@]}"; do
+    NOTE=""; [ "${#PARTS[@]}" -gt 1 ] && NOTE=" part $((i + 1))/${#PARTS[@]}"
+    RESPONSE="$(telegram sendDocument -F "document=@${PARTS[$i]}" -F "caption=Telenotify backup $STAMP ($SIZE)$NOTE. Encrypted; restore with deploy/backup/restore.sh")"
+    echo "$RESPONSE" | grep -q '"ok":true' || { log "Telegram upload failed: $RESPONSE"; false; }
+  done
+  log "Sent to Telegram (${#PARTS[@]} file(s))"
 fi
 log "Backup done"
