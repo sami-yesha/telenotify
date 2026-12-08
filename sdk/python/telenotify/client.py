@@ -68,7 +68,7 @@ class Telenotify:
 
         headers = {
             "x-api-key": self.api_key,
-            "user-agent": "telenotify-python/0.1.1",
+            "user-agent": "telenotify-python/0.1.2",
         }
         encoded_body: Optional[bytes] = None
         if body is not None:

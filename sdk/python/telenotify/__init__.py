@@ -8,7 +8,7 @@ from .errors import TelenotifyError, WebhookSignatureError
 from .verification_token import verify_token
 from .webhooks import construct_event, verify_signature
 
-__version__ = "0.1.1"
+__version__ = "0.1.2"
 __all__ = [
     "Telenotify",
     "TelenotifyError",

@@ -5,7 +5,7 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setup(
     name="telenotify-python",
-    version="0.1.1",
+    version="0.1.2",
     author="sami-yesha",
     description="Official Python client for Telenotify: Telegram-first customer notifications and phone verification",
     long_description=long_description,

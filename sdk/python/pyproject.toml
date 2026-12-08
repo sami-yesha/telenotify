@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "telenotify-python"
-version = "0.1.1"
+version = "0.1.2"
 description = "Official Python client for Telenotify: Telegram-first customer notifications and phone verification"
 readme = "README.md"
 authors = [
@@ -29,7 +29,7 @@ dependencies = []
 
 [project.urls]
 Homepage = "https://telenotify.et"
-Documentation = "https://telenotify.et/docs"
+Documentation = "https://github.com/sami-yesha/telenotify/tree/main/sdk/python#readme"
 Repository = "https://github.com/sami-yesha/telenotify"
 
 [tool.setuptools.packages.find]
